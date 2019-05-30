@@ -35,7 +35,6 @@ All elements can have:
 |-
 | img     || im(a)g(e)      || Image   || src: location / alt: text         ||  <nowiki> <img  alt="This is a pipe"          src="http://upload.a.org/wikipedia/MagritteNotAPipe.jpg."> </nowiki>
 |-
-
 |}
 
 == Data structure ==
@@ -53,7 +52,9 @@ All elements can have:
 |}
 
 === Table ===
+
 [https://www.w3schools.com/tags/tryit.asp?filename=tryhtml_table_test Try it]
+
 <pre>
 <nowiki>
 <table>
@@ -69,6 +70,17 @@ All elements can have:
 </table>
 </nowiki>
 </pre>
+
+{|
+! Element !! Stands for       !! Meaning  !! Attribute !! Sample
+|-
+| th      || t(able) h(eader) || header   || _  ||  <nowiki> <tr> <th> header 1</th> <th> header 2</th> </tr></nowiki>
+|-
+| td      || t(able) d(ata)    || Cell    || _  ||  <nowiki> <td> cell 1 </td> </nowiki>
+|-
+| tr      || t(able) r(ow)     || Line    || _  ||  <nowiki> <tr> <td> cell 1</td> <td> cell 2</td> </tr> </nowiki>
+|-
+|}
 
 == User interaction (Form markup) ==
 {|
