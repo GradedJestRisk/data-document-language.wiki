@@ -2,20 +2,63 @@
 
 [https://www.w3schools.com/tags Too many of them here]
 
-{|
-! Element !! Name !! Attribute !! 
-|-
-| hX || header level X || <h1> I'm the first and only header in this whole page </p> ||
-|-
-| p || paragraph || <code> <p> I'm the paragraph's text </p> </code>||
-|-
-| div || section|| <code> <div style="background-color:lightblue"> <h3>This is a heading</h3> <p>This is a paragraph. </p> </div> </code>||
-|}
-
 
 All elements can have:
-* id: <code> <nowiki> <p id="warningArea" > </nowiki> </code>
-* class : <code class="mandatoryFields"> <p id=warningArea > </code>
+* id:    <nowiki> <p id="warningArea" > </nowiki> 
+* class : <nowiki><p class="mandatoryFields"> </nowiki> 
+
+== Basic blocks ==
+{|
+! Element !! Stands for !! Meaning !! Attribute !! Sample
+|-
+| h X || h (eader) level X || _                   || _                   ||  <nowiki> <h1> I'm the first and only header in this whole page </h1> </nowiki>
+|-
+| p   || p(aragraph)      || lowest-level element || _ || <nowiki> <p> I'm the paragraph's text </p> </nowiki>
+|-
+| div || (document) div(isions) || container      || _  || <nowiki> <div style="background-color:lightblue"> <h3>This is a heading</h3> <p>This is a paragraph. </p> </div> </nowiki>
+|-
+|}
+
+== Format ==
+{|
+! Element !! Stands for     !! Meaning  !! Attribute !! Sample
+|-
+| em      || emp(hasized)  || Italics ?|| _           ||  <nowiki> read this  <strong> correctly </strong> </nowiki>
+|-
+| strong  || strong         || Bold    || _            || <nowiki> <strong>Shouting outt </p> </nowiki>
+|-
+|}
+
+== Graphics ==
+{|
+! Element !! Stands for     !! Meaning  !! Attribute !! Sample
+|-
+| img     || im(a)g(e)      || Image   || src: location / alt: text         ||  <nowiki> <img  alt="This is a pipe"          src="http://upload.a.org/wikipedia/MagritteNotAPipe.jpg."> </nowiki>
+|-
+
+|}
+
+== Data structure ==
+{|
+! Element !! Stands for      !! Meaning     !! Attribute !! Sample
+|-
+| ul      || u(nordred) l(ist) || Bullet list || _           ||  <nowiki> <ul> (Some li) </ul> </nowiki>
+|-
+| ol      || o(rdred) l(ist) || Numberre list || _           ||  <nowiki> <ol> (Some li) </ol> </nowiki>
+|-
+| li      || l(ist) i(tem)   || List item   || _            || <nowiki> <ul> <li>line 1 </li> <li>line 2 </li> </ul> </nowiki>
+|-
+|}
+
+== User interaction (Form markup) ==
+{|
+! Type   !! Visual form      !! Attribute !! Sample
+|-
+| text   || Entry fileld      || _           ||  <nowiki> <input type="text" name="fname"> </nowiki>
+|-
+| submit || Clickable button ||  _      ||  <nowiki> <input type="submit" value="Submit form"> </nowiki>
+|-
+|}
 
 = Templates =
 [https://github.com/GradedJestRisk/js-training/blob/master/template.html Here]
