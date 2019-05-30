@@ -1,3 +1,22 @@
+= Best friends =
+
+[https://www.w3schools.com/tags Too many of them here]
+
+{|
+! Element !! Name !! Attribute !! 
+|-
+| hX || header level X || <h1> I'm the first and only header in this whole page </p> ||
+|-
+| p || paragraph || <code> <p> I'm the paragraph's text </p> </code>||
+|-
+| div || section|| <code> <div style="background-color:lightblue"> <h3>This is a heading</h3> <p>This is a paragraph. </p> </div> </code>||
+|}
+
+
+All elements can have:
+* id: <code> <nowiki> <p id="warningArea" > </nowiki> </code>
+* class : <code class="mandatoryFields"> <p id=warningArea > </code>
+
 = Templates =
 [https://github.com/GradedJestRisk/js-training/blob/master/template.html Here]
 
