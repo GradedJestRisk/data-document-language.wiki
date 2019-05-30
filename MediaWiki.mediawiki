@@ -1,20 +1,18 @@
 = List =
-Here it:
-* level1 item
-** level 2 item
-** level 2 item
 
 <pre>
 <nowiki> 
-
-Here it:
+This is a list of list:
 * level1 item
 ** level 2 item
 ** level 2 item
-
 </nowiki>
 </pre>
 
+This is a list of list:
+* level1 item
+** level 2 item
+** level 2 item
 
 
 = Table =
