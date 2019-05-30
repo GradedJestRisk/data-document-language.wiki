@@ -3,6 +3,17 @@ Here it:
 * level1 item
 ** level 2 item
 ** level 2 item
+<pre>
+<nowiki> 
+
+Here it:
+* level1 item
+** level 2 item
+** level 2 item
+
+</nowiki>
+</pre>
+
 
 
 = Table =
