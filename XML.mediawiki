@@ -1,5 +1,7 @@
 = person =
 <pre>
+<!--This is a comment -->
+<?xml version="1.0" encoding="UTF-8"?>
 <person>
   <firstName>John</firstName>
   <lastName>Smith</lastName>
