@@ -1,3 +1,5 @@
+= Format =
+[https://www.mediawiki.org/wiki/Help:Formatting]
 = List =
 
 <pre>
