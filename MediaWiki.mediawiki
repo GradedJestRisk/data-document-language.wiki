@@ -24,9 +24,9 @@ This is a list of list:
 {|
 ! Column1 header!! Column2 header
 |-
-| row 1, column 1 || row 1, column 2  || 
+| row 1, column 1 || row 1, column 2 
 |-
-| row 2, column 2 || row 2, column 2 || 
+| row 2, column 2 || row 2, column 2  
 |}
 </nowiki>
 </pre>
@@ -34,7 +34,7 @@ This is a list of list:
 {|
 ! Column1 header!! Column2 header
 |-
-| row 1, column 1 || row 1, column 2  || 
+| row 1, column 1 || row 1, column 2 
 |-
-| row 2, column 2 || row 2, column 2 || 
+| row 2, column 2 || row 2, column 2
 |}
