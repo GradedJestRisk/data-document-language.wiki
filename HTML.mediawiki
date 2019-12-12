@@ -1,3 +1,36 @@
+= Structure =
+== head ==
+List:
+* title :
+* meta :
+** name / content
+* script :
+* style : CSS
+* link: TOC ?
+** att:rel="stylesheet"
+** att:href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+* base: base adresse
+
+== body ==
+List:
+* text
+** containers : rendering respective to other items
+** block (eg div - division) 
+*** contains block or inline
+*** When rendered visually, [https://www2.cs.sfu.ca/CourseCentral/165/common/ref/wdgxhtml10/block.html  block-level ] elements begin on a new line.
+*** markup:
+**** paragraph: p 
+** inline (eg span) => inline only
+
+* list
+* links
+* tables
+* images
+
+
+W>hy ?
+*Inline elements cannot be placed directly inside the <body> element; they must be wholly nested within block-level element
+
 = Best friends =
 
 [https://www.w3schools.com/tags Too many of them here]
