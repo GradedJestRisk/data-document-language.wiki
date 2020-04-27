@@ -1,7 +1,11 @@
 Links:
+* [https://daringfireball.net/projects/markdown/syntax Original API]
 * [https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet Cheatsheet]
 * [http://doctoc.herokuapp.com/ TOC generation]
+
+
 = General =
+
 <pre>
 Heading
 =======
