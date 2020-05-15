@@ -18,7 +18,7 @@ This is a list of list:
 
 
 = Table =
-
+[https://www.tablesgenerator.com/mediawiki_tables Generator]
 <pre>
 </nowiki>
 {|
