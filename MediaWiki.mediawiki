@@ -22,19 +22,15 @@ This is a list of list:
 <pre>
 </nowiki>
 {|
-! Column1 header!! Column2 header
-|-
-| row 1, column 1 || row 1, column 2 
-|-
-| row 2, column 2 || row 2, column 2  
+! Column1 header !! Column2 header !! Column2 header    !! |-
+| row 1, column 1 || row 1, column 2 || row 1, column 3 || |-
+| row 2, column 2 || row 2, column 2 || row 2, column 3 || |-
 |}
 </nowiki>
 </pre>
 
 {|
-! Column1 header!! Column2 header
-|-
-| row 1, column 1 || row 1, column 2 
-|-
-| row 2, column 2 || row 2, column 2
+! Column1 header !! Column2 header !! Column2 header    !! |-
+| row 1, column 1 || row 1, column 2 || row 1, column 3 || |-
+| row 2, column 2 || row 2, column 2 || row 2, column 3 || |-
 |}
