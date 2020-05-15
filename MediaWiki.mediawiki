@@ -1,7 +1,12 @@
+= General =
+List:
+* prevent wiki rendering: use nowiki markup: <nowiki> <code>some code </code> </nowiki>
+* table of contents (summary): <nowiki>__TOC__</nowiki>
+
 = Format =
 [https://www.mediawiki.org/wiki/Help:Formatting]
-= List =
 
+= List =
 <pre>
 <nowiki> 
 This is a list of list:
