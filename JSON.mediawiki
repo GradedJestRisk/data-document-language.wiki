@@ -3,7 +3,10 @@ List:
 * subset of JavaScript class-free object instantiation
 * filename ends with .json
 * [ https://jsonlint.com/ validate JSON ]
-* browse with [https://goessner.net/articles/JsonPath/ JSONPath]
+
+Browse (JSONPath)
+* [https://goessner.net/articles/JsonPath/ API]
+* [https://jsonpath.com/ sandbox]
 
 = Samples =
 == Person ==
