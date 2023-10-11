@@ -3,6 +3,9 @@ List:
 * prevent wiki rendering: use nowiki markup: <nowiki> <code>some code </code> </nowiki>
 * table of contents (summary): <nowiki>__TOC__</nowiki>
 
+
+Translate from Markdown and many more https://pandoc.org/try/
+
 = Format =
 [https://www.mediawiki.org/wiki/Help:Formatting]
 
