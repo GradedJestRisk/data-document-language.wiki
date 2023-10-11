@@ -3,7 +3,7 @@ Links:
 * [https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet Cheatsheet]
 * [http://doctoc.herokuapp.com/ TOC generation]
 
-
+Translate to MediaWiki and many more https://pandoc.org/try/
 = General =
 
 <pre>
