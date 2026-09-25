@@ -4,7 +4,9 @@ List:
 * table of contents (summary): <nowiki>__TOC__</nowiki>
 
 
-Translate from Markdown and many more https://pandoc.org/try/
+Translate from Markdown
+ - CLI: [https://github.com/GradedJestRisk/linux-training/wiki/language]
+ - [https://pandoc.org/try/]
 
 = Format =
 [https://www.mediawiki.org/wiki/Help:Formatting]
