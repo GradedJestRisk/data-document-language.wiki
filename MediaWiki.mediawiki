@@ -5,8 +5,8 @@ List:
 
 
 Translate from Markdown
- - CLI: [https://github.com/GradedJestRisk/linux-training/wiki/language]
- - [https://pandoc.org/try/]
+* CLI: [https://github.com/GradedJestRisk/linux-training/wiki/language]
+* [https://pandoc.org/try/]
 
 = Format =
 [https://www.mediawiki.org/wiki/Help:Formatting]
